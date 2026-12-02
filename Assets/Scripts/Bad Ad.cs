@@ -20,7 +20,7 @@ public class BadAd : MonoBehaviour
         Destroy(transform.parent.gameObject);
     }
 
-    void OnMouseDown()
+    public void OnMouseDown()
     {
         //on click generate 5 ads
         while(count < 5){

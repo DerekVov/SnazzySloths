@@ -18,8 +18,25 @@ public class ClickPriority : MonoBehaviour
             {
                 if (hit.CompareTag("AdClose"))
                 {
-                    Destroy(hit.transform.parent.gameObject);
-                    break;
+                    GoodAd goodAd = hit.GetComponentInParent<GoodAd>();
+                    BadAd badAd = hit.GetComponentInParent<BadAd>();
+                    Ads normalAd = hit.GetComponentInParent<Ads>();
+
+                    if (goodAd != null)
+                    {
+                        goodAd.OnMouseDown();
+                    }
+                    else if (badAd != null)
+                    {
+                        badAd.OnMouseDown();
+                    }
+                    else if (normalAd != null)
+                    {
+                        normalAd.OnMouseDown();
+                    }
+
+                    return;
+
                 }
             }
             //2nd priority: the body of the ad blocks anything over it
