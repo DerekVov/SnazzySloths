@@ -3,19 +3,23 @@ using UnityEngine;
 
 public class AdPlacer : MonoBehaviour
 {
+    // need ad prefab to generate ads
     public GameObject AdPrefab;
     private bool isOkToCreate = true;
-
-    [SerializeField] private GameObject adArea;
+    
+    // HELP I HAD SOME SENIORS TRY TO HELP SPAWN ADS IN BOUNDS IDK WHAT THIS IS
+    [SerializeField] private GameObject adArea; 
+    //JON PLEASE DON'T MAKE ME EXPLAIN WHAT A SERIALIZED FIELD IS I TRULY DON'T KNOW
+    
     void Update()
     {
-        if (isOkToCreate)
+        if (isOkToCreate) // is creation ok? then start spawning
         {
             StartCoroutine(CountDownUntilCreation());
         }
         
     }
-    IEnumerator CountDownUntilCreation()
+    IEnumerator CountDownUntilCreation() //wait to spawn and regular ads don't have despawn timers
     {
         isOkToCreate = false;
         float secondsToWait = Random.Range(GameParameters.AdMinSecondsToWait,GameParameters.AdMaxSecondsToWait);
@@ -24,7 +28,7 @@ public class AdPlacer : MonoBehaviour
         isOkToCreate = true;
     }
 
-    private void Place()
+    private void Place() // idk what a serialized field is but this works instead (the seniors called me boring)
     {
         float randomX = Random.Range(-6.5f, 6.5f);
         float randomY = Random.Range(-3.5f, 3.5f);

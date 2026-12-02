@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2172685620584970545}
   m_Layer: 0
   m_Name: Close
-  m_TagString: Untagged
+  m_TagString: AdClose
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -165,7 +165,7 @@ GameObject:
   - component: {fileID: 2063817389901682044}
   m_Layer: 0
   m_Name: Bad Ad
-  m_TagString: Untagged
+  m_TagString: Ad
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -213,7 +213,7 @@ GameObject:
   - component: {fileID: 501996297780493734}
   m_Layer: 0
   m_Name: Popup
-  m_TagString: Untagged
+  m_TagString: Blocker
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

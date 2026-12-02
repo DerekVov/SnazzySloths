@@ -3,6 +3,7 @@ using System.Collections;
 
 public class GoodAd : MonoBehaviour
 {
+    //initial raidus, can modify if too weak or OP
     public float destroyRadius = 3f;
     // Starts Coroutine
     public void Start()
@@ -24,7 +25,11 @@ public class GoodAd : MonoBehaviour
         // Destroy all nearby parent objects
         foreach (Collider2D nearby in nearbyObjects)
         {
-            Destroy(nearby.transform.parent.gameObject);
+            // detroys everything in radius tagged "Ad" 
+            if (nearby.transform.parent.CompareTag("Ad"))
+            {
+                Destroy(nearby.transform.parent.gameObject);
+            }
         }
     }
 }

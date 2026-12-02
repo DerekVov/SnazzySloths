@@ -3,6 +3,7 @@ using System.Collections;
 
 public class GoodAdPlacer : MonoBehaviour
 {
+    // need good ad prefab to generate good ads
     public GameObject GoodAdPrefab;
     private bool isOkToCreate = true;
 
@@ -15,7 +16,7 @@ public class GoodAdPlacer : MonoBehaviour
         }
         
     }
-    IEnumerator CountDownUntilCreation()
+    IEnumerator CountDownUntilCreation() //Instead of tracking despawn this one tracks spawn
     {
         isOkToCreate = false;
         float secondsToWait = Random.Range(GameParameters.GoodAdMinSecondsToWait,GameParameters.GoodAdMaxSecondsToWait);
@@ -24,7 +25,7 @@ public class GoodAdPlacer : MonoBehaviour
         isOkToCreate = true;
     }
 
-    private void Place()
+    private void Place() //Place good ad's in this space
     {
         float randomX = Random.Range(-6.5f, 6.5f);
         float randomY = Random.Range(-3.5f, 3.5f);
