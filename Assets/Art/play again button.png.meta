@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: afbad757e6e6a4fed9c56c06d2500869
+guid: 2e3d836260ae94b8b8b92e571a944d4a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8704673707003594848
-    second: bad_pop_up_1_0
+      213: -248468836454385782
+    second: play again button_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: bad_pop_up_1_0
+      name: play again button_0
       rect:
         serializedVersion: 2
-        x: 103
-        y: 271
-        width: 722
-        height: 458
+        x: 331
+        y: 837
+        width: 1421
+        height: 411
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 068c1affd963dc870800000000000000
-      internalID: 8704673707003594848
+      spriteID: a87b161e8e24d8cf0800000000000000
+      internalID: -248468836454385782
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      bad_pop_up_1_0: 8704673707003594848
+      play again button_0: -248468836454385782
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
