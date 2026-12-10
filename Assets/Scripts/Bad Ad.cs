@@ -26,8 +26,8 @@ public class BadAd : MonoBehaviour
     {
         //on click generate 5 ads
         while(count < 5){
-            float randomX = Random.Range(-6.5f, 6.5f);
-            float randomY = Random.Range(-2.75f, 2.75f);
+            float randomX = Random.Range(-3.75f, 3.75f);
+            float randomY = Random.Range(-2f, 2f);
             Instantiate(GetRandomAd(),new Vector3(randomX, randomY, 10), Quaternion.identity);
             count++;
         }

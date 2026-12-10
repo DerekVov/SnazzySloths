@@ -27,8 +27,8 @@ public class GoodAdPlacer : MonoBehaviour
 
     private void Place() //Place good ad's in this space
     {
-        float randomX = Random.Range(-6.5f, 6.5f);
-        float randomY = Random.Range(-3.5f, 3.5f);
+        float randomX = Random.Range(-4.5f, 4.5f);
+        float randomY = Random.Range(-2f, 2f);
         Instantiate(GoodAdPrefab, new Vector3(randomX, randomY, 10), Quaternion.identity);
     }
 }

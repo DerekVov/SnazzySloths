@@ -166,6 +166,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9025629288303151629}
   - component: {fileID: 163496226273431754}
+  - component: {fileID: 1924810825584662056}
   m_Layer: 3
   m_Name: BadPopUpAd
   m_TagString: Ad
@@ -202,6 +203,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7ebf19c580e0496186fac56c4d86f3e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Sorting
+--- !u!114 &1924810825584662056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4249492728417758851}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99a65d60a4cb547b086031634df4fe6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IgnoreAdHitbox
 --- !u!1 &6951651979517396510
 GameObject:
   m_ObjectHideFlags: 0
