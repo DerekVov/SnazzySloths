@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1893742947208408148}
   - component: {fileID: 4165942137186646417}
   - component: {fileID: 2749431558151681475}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Close
   m_TagString: AdClose
   m_Icon: {fileID: 0}
@@ -162,7 +162,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9025629288303151629}
   - component: {fileID: 163496226273431754}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ad 1
   m_TagString: Ad
   m_Icon: {fileID: 0}
@@ -209,7 +209,7 @@ GameObject:
   - component: {fileID: 3432119397363685939}
   - component: {fileID: 5445591779720673733}
   - component: {fileID: 601410460034082092}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Popup
   m_TagString: Blocker
   m_Icon: {fileID: 0}

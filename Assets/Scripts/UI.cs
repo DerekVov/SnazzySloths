@@ -12,6 +12,7 @@ public class UI : MonoBehaviour
     {
         HideStartScreen();
         ShowHudScreen();
+        Game.StartGame();
     }
     
     public void Start()

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1893742947208408148}
   - component: {fileID: 4165942137186646417}
   - component: {fileID: 2749431558151681475}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Close
   m_TagString: AdClose
   m_Icon: {fileID: 0}
@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 2.669, y: 1.895, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 2.9411764}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 9025629288303151629}
@@ -162,7 +162,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9025629288303151629}
   - component: {fileID: 163496226273431754}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: MysteryBoxAd
   m_TagString: Ad
   m_Icon: {fileID: 0}
@@ -209,7 +209,7 @@ GameObject:
   - component: {fileID: 3432119397363685939}
   - component: {fileID: 5445591779720673733}
   - component: {fileID: 601410460034082092}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Popup
   m_TagString: Blocker
   m_Icon: {fileID: 0}
@@ -325,9 +325,9 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.08007215}
+  m_Offset: {x: 0.023976088, y: 0.27956647}
   m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
+    border: {x: 1.03, y: 2.69, z: 0.75, w: 1.77}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 9, y: 9}
     newSize: {x: 1, y: 1}
@@ -335,5 +335,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.0026472, y: 0.83181334}
+  m_Size: {x: 6.9966226, y: 3.6609693}
   m_EdgeRadius: 0
