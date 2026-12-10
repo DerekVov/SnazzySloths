@@ -1,10 +1,11 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class AdPlacer : MonoBehaviour
 {
     // need ad prefab to generate ads
-    public GameObject AdPrefab;
+    public List<GameObject> Ads;
     private bool isOkToCreate = true;
     
     // HELP I HAD SOME SENIORS TRY TO HELP SPAWN ADS IN BOUNDS IDK WHAT THIS IS
@@ -31,7 +32,14 @@ public class AdPlacer : MonoBehaviour
     private void Place() // idk what a serialized field is but this works instead (the seniors called me boring)
     {
         float randomX = Random.Range(-6.5f, 6.5f);
-        float randomY = Random.Range(-3.5f, 3.5f);
-        Instantiate(AdPrefab, new Vector3(randomX, randomY, 10), Quaternion.identity);
+        float randomY = Random.Range(-2.75f, 2.75f);
+        
+        Instantiate(GetRandomAd(), new Vector3(randomX, randomY, 10), Quaternion.identity);
+    }
+
+    private GameObject GetRandomAd()
+    {
+        int randomIndex = Random.Range(0, Ads.Count);
+        return Ads[randomIndex];
     }
 }
