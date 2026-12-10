@@ -152,7 +152,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1570308f923f143678210d8825cefd88, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BadAd
-  AdPrefab: {fileID: 4249492728417758851, guid: d813744dcd16e4ab8afdee1146a64a8b, type: 3}
+  Ads:
+  - {fileID: 4249492728417758851, guid: ed8f829b1c3104da0b81c15875d8863e, type: 3}
+  - {fileID: 4249492728417758851, guid: 87cee55c621b24c89b7d2af8031bceab, type: 3}
+  - {fileID: 4249492728417758851, guid: a19d98a63567a4bea9551c56c86dafee, type: 3}
 --- !u!1 &4249492728417758851
 GameObject:
   m_ObjectHideFlags: 0

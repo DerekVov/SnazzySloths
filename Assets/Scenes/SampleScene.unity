@@ -1283,7 +1283,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: babad150419644a38b35b74eedd8632e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AdPlacer
-  AdPrefab: {fileID: 4249492728417758851, guid: d813744dcd16e4ab8afdee1146a64a8b, type: 3}
+  Ads:
+  - {fileID: 4249492728417758851, guid: ed8f829b1c3104da0b81c15875d8863e, type: 3}
+  - {fileID: 4249492728417758851, guid: 87cee55c621b24c89b7d2af8031bceab, type: 3}
+  - {fileID: 4249492728417758851, guid: a19d98a63567a4bea9551c56c86dafee, type: 3}
   adArea: {fileID: 0}
 --- !u!4 &1247012109
 Transform:
@@ -1312,7 +1315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 166d0cb8ee6e34142a70f99ab1bdbc59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BadAdPlacer
-  BadAdPrefab: {fileID: 4249492728417758851, guid: 1a3ec9d326df345e795c3fc2c44e0e15, type: 3}
+  BadAdPrefab: {fileID: 4249492728417758851, guid: 3103bb1a56aba498dbe45eab0eaa0ab2, type: 3}
 --- !u!114 &1247012111
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1325,7 +1328,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 659fbbddfddf74e43bc511adc997e403, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GoodAdPlacer
-  GoodAdPrefab: {fileID: 4249492728417758851, guid: a0a769ae80d0949dbbbfa8a1e6348012, type: 3}
+  GoodAdPrefab: {fileID: 4249492728417758851, guid: 72b44149c1b2f40738714e5af5e35cbe, type: 3}
 --- !u!1 &1280468291
 GameObject:
   m_ObjectHideFlags: 0
