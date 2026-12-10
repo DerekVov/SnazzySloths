@@ -27,8 +27,8 @@ public class BadAdPlacer : MonoBehaviour
 
     private void Place() // place bad ads in these parameters
     {
-        float randomX = Random.Range(-6.5f, 6.5f);
-        float randomY = Random.Range(-3.5f, 3.5f);
+        float randomX = Random.Range(-4f, 4f);
+        float randomY = Random.Range(-2f, 2f);
         Instantiate(BadAdPrefab, new Vector3(randomX, randomY, 10), Quaternion.identity);
     }
 }

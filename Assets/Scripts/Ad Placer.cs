@@ -31,7 +31,7 @@ public class AdPlacer : MonoBehaviour
 
     private void Place() // idk what a serialized field is but this works instead (the seniors called me boring)
     {
-        float randomX = Random.Range(-4f, 4f);
+        float randomX = Random.Range(-4.5f, 4.5f);
         float randomY = Random.Range(-2f, 2f);
         
         Instantiate(GetRandomAd(), new Vector3(randomX, randomY, 10), Quaternion.identity);
