@@ -47,13 +47,25 @@ public class ClickPriority : MonoBehaviour
                     return;
                 }
             }
+            
+            // 3rd priority: Virus minions take precedent over main virus
+            foreach (Collider2D hit in mouseClick)
+            {
+                VirusMinion m = hit.GetComponent<VirusMinion>();
+                if (m != null)
+                {
+                    m.OnClicked();
+                    return;
+                }
+            }
 
-            // Third priority: Virus receives click and takes damage
+            // 4rd priority: Main virus receives click and takes damage
             foreach (Collider2D hit in mouseClick)
             {
                 if (hit.CompareTag("Virus"))
                 {
-                    hit.transform.localScale *= 0.99f;
+                    Virus v = hit.GetComponent<Virus>(); // NEW VIRUS DAMAGE CODE
+                    v.OnClicked();
 
                 }
             }
