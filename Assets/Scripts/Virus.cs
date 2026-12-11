@@ -26,6 +26,8 @@ public class Virus : MonoBehaviour
     public GameObject[] normalAds;
     public GameObject goodAd;
     public GameObject badAd;
+    //Show UI
+    public UI Ui;
     
     // 0 = inactive, 1-3 = working, 4 = dead, 5 = exploding
     // 1 activates on start, 2 activates at 50%, 3 activates once minions are killed, 4 actives when hp = 0, 5 activates like 5 sec later idk
@@ -165,6 +167,7 @@ public class Virus : MonoBehaviour
         body.angularVelocity = 0f; // STOPS ANY REMAINING SPIN
         transform.rotation = Quaternion.identity; // STRAIGHTENS THE SPRITE
         GetComponent<Animator>().Play("BOOM"); // explodes.
+        
     }
     
     void SpawnAd()

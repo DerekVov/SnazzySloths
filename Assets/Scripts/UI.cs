@@ -7,10 +7,19 @@ public class UI : MonoBehaviour
     public CanvasGroup WinScreenCanvasGroup;
     public CanvasGroup LoseScreenCanvasGroup;
     public CanvasGroup HudCanvasGroup;
-    
+
+
     public void OnStartButtonClick()
     {
         HideStartScreen();
+        ShowHudScreen();
+        Game.StartGame();
+    }
+
+    public void OnPlayAgainButtonClick()
+    {
+        HideWinScreen();
+        HideLoseScreen();
         ShowHudScreen();
         Game.StartGame();
     }

@@ -5,11 +5,25 @@ public class GoodAdPlacer : MonoBehaviour
 {
     // need good ad prefab to generate good ads
     public GameObject GoodAdPrefab;
-    private bool isOkToCreate = true;
+    private bool isOkToCreate = false;
+    private bool isActive = false;
 
-    
+    public void StartPlacing()
+    {
+        isOkToCreate = true;
+        isActive = true;
+    }
+    public void StopPlacing()
+    {
+        isActive = false;
+        isOkToCreate = false;
+    }
     void Update()
     {
+        if (!isActive)
+        {
+            return;
+        }
         if (isOkToCreate)
         {
             StartCoroutine(CountDownUntilCreation());

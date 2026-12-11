@@ -419,6 +419,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &82692253 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
+  m_PrefabInstance: {fileID: 1136587833}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &518325936
 GameObject:
   m_ObjectHideFlags: 0
@@ -1135,6 +1140,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -2039783273430546888, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
+      propertyPath: Ui
+      value: 
+      objectReference: {fileID: 1877009945}
     - target: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
       propertyPath: m_Name
       value: Virus
@@ -1394,6 +1403,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 150fbc3a824194c85b6991cb37db224a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Game
+  Ui: {fileID: 1877009945}
+  AdPlacer: {fileID: 1247012108}
+  BadAdPlacer: {fileID: 1247012110}
+  GoodAdPlacer: {fileID: 1247012111}
+  Virus: {fileID: 82692253}
 --- !u!4 &1232908793
 Transform:
   m_ObjectHideFlags: 0
@@ -1703,7 +1717,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1877009945}
         m_TargetAssemblyTypeName: UI, Assembly-CSharp
-        m_MethodName: OnStartButtonClick
+        m_MethodName: OnPlayAgainButtonClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1835,7 +1849,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1877009945}
         m_TargetAssemblyTypeName: UI, Assembly-CSharp
-        m_MethodName: OnStartButtonClick
+        m_MethodName: OnPlayAgainButtonClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2005,6 +2019,8 @@ MonoBehaviour:
   WinScreenCanvasGroup: {fileID: 1280468295}
   LoseScreenCanvasGroup: {fileID: 44025675}
   HudCanvasGroup: {fileID: 1231037405}
+  VirusPrefab: {fileID: 0}
+  currentVirus: {fileID: 0}
 --- !u!4 &1877009946
 Transform:
   m_ObjectHideFlags: 0

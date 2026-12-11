@@ -6,14 +6,29 @@ public class AdPlacer : MonoBehaviour
 {
     // need ad prefab to generate ads
     public List<GameObject> Ads;
-    private bool isOkToCreate = true;
-    
+    private bool isOkToCreate = false;
+
+    private bool isActive = false;
     // HELP I HAD SOME SENIORS TRY TO HELP SPAWN ADS IN BOUNDS IDK WHAT THIS IS
     [SerializeField] private GameObject adArea; 
     //JON PLEASE DON'T MAKE ME EXPLAIN WHAT A SERIALIZED FIELD IS I TRULY DON'T KNOW
-    
+    public void StartPlacing()
+    {
+        isOkToCreate = true;
+        isActive = true;
+    }
+
+    public void StopPlacing()
+    {
+        isActive = false;
+        isOkToCreate = false;
+    }
     void Update()
     {
+        if (!isActive)
+        {
+            return;
+        }
         if (isOkToCreate) // is creation ok? then start spawning
         {
             StartCoroutine(CountDownUntilCreation());
