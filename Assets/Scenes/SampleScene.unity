@@ -2019,8 +2019,6 @@ MonoBehaviour:
   WinScreenCanvasGroup: {fileID: 1280468295}
   LoseScreenCanvasGroup: {fileID: 44025675}
   HudCanvasGroup: {fileID: 1231037405}
-  VirusPrefab: {fileID: 0}
-  currentVirus: {fileID: 0}
 --- !u!4 &1877009946
 Transform:
   m_ObjectHideFlags: 0
