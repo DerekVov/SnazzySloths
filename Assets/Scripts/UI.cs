@@ -7,6 +7,7 @@ public class UI : MonoBehaviour
     public CanvasGroup WinScreenCanvasGroup;
     public CanvasGroup LoseScreenCanvasGroup;
     public CanvasGroup HudCanvasGroup;
+    public Game Game;
 
 
     public void OnStartButtonClick()

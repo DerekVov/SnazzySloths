@@ -9,6 +9,7 @@ public class AdPlacer : MonoBehaviour
     private bool isOkToCreate = false;
 
     private bool isActive = false;
+    private Coroutine createRoutine;
     // HELP I HAD SOME SENIORS TRY TO HELP SPAWN ADS IN BOUNDS IDK WHAT THIS IS
     [SerializeField] private GameObject adArea; 
     //JON PLEASE DON'T MAKE ME EXPLAIN WHAT A SERIALIZED FIELD IS I TRULY DON'T KNOW
@@ -22,6 +23,11 @@ public class AdPlacer : MonoBehaviour
     {
         isActive = false;
         isOkToCreate = false;
+        if (createRoutine != null)
+        {
+            StopCoroutine(createRoutine);
+        }
+        
     }
     void Update()
     {
@@ -31,7 +37,7 @@ public class AdPlacer : MonoBehaviour
         }
         if (isOkToCreate) // is creation ok? then start spawning
         {
-            StartCoroutine(CountDownUntilCreation());
+            createRoutine = StartCoroutine(CountDownUntilCreation());
         }
         
     }

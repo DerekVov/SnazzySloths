@@ -9,6 +9,8 @@ public class Game : MonoBehaviour
     public BadAdPlacer BadAdPlacer;
     public GoodAdPlacer GoodAdPlacer;
     public GameObject Virus;
+    public GameObject VirusFactory;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -32,10 +34,16 @@ public class Game : MonoBehaviour
         }
     }
     
-    public static void StartGame()
+    public void StartGame()
     {
         isGameRunning = true;
         FindFirstObjectByType<Game>().StartPlacers();
+        SpawnVirus();
+    }
+
+    public void SpawnVirus()
+    {
+        Virus = Instantiate(VirusFactory, new Vector3(0,0, 10), Quaternion.identity);
     }
 
     private void StartPlacers()
@@ -85,6 +93,12 @@ public class Game : MonoBehaviour
         {
             Destroy(ad);
         }
+
+        if (Virus != null)
+        {
+            Destroy(Virus);
+            Virus = null;
+        }
     }
 
     public void Win()
@@ -97,6 +111,7 @@ public class Game : MonoBehaviour
         {
             Destroy(ad);
         }
+        
     }
 
     

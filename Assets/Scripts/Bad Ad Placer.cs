@@ -7,6 +7,7 @@ public class BadAdPlacer : MonoBehaviour
     public GameObject BadAdPrefab;
     private bool isOkToCreate = false; // are we good to make prefabs
     private bool isActive = false;
+    private Coroutine createRoutine;
     public void StartPlacing()
     {
         isOkToCreate = true;
@@ -16,6 +17,10 @@ public class BadAdPlacer : MonoBehaviour
     {
         isActive = false;
         isOkToCreate = false;
+        if (createRoutine != null)
+        {
+            StopCoroutine(createRoutine);
+        }
     }
     
     void Update()
@@ -26,7 +31,7 @@ public class BadAdPlacer : MonoBehaviour
         }
         if (isOkToCreate) // if we good, then start generating bad ads
         {
-            StartCoroutine(CountDownUntilCreation());
+            createRoutine = StartCoroutine(CountDownUntilCreation());
         }
         
     }

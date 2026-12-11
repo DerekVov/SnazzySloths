@@ -419,11 +419,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &82692253 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-  m_PrefabInstance: {fileID: 1136587833}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &518325936
 GameObject:
   m_ObjectHideFlags: 0
@@ -1132,67 +1127,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1110663118}
   m_CullTransparentMesh: 1
---- !u!1001 &1136587833
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -2039783273430546888, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: Ui
-      value: 
-      objectReference: {fileID: 1877009945}
-    - target: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_Name
-      value: Virus
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -2.40275
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.14858
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8131018649075853224, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
 --- !u!1 &1225861759
 GameObject:
   m_ObjectHideFlags: 0
@@ -1407,7 +1341,8 @@ MonoBehaviour:
   AdPlacer: {fileID: 1247012108}
   BadAdPlacer: {fileID: 1247012110}
   GoodAdPlacer: {fileID: 1247012111}
-  Virus: {fileID: 82692253}
+  Virus: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
+  VirusFactory: {fileID: 1604958203292073695, guid: 40c22468c7590054d907b0c57be409cc, type: 3}
 --- !u!4 &1232908793
 Transform:
   m_ObjectHideFlags: 0
@@ -2019,6 +1954,7 @@ MonoBehaviour:
   WinScreenCanvasGroup: {fileID: 1280468295}
   LoseScreenCanvasGroup: {fileID: 44025675}
   HudCanvasGroup: {fileID: 1231037405}
+  Game: {fileID: 1232908792}
 --- !u!4 &1877009946
 Transform:
   m_ObjectHideFlags: 0
@@ -2482,7 +2418,6 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 68353342}
   - {fileID: 1247012109}
-  - {fileID: 1136587833}
   - {fileID: 1225861761}
   - {fileID: 1883308837}
   - {fileID: 1878121057}

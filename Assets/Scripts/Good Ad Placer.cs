@@ -7,6 +7,7 @@ public class GoodAdPlacer : MonoBehaviour
     public GameObject GoodAdPrefab;
     private bool isOkToCreate = false;
     private bool isActive = false;
+    private Coroutine createRoutine;
 
     public void StartPlacing()
     {
@@ -17,6 +18,10 @@ public class GoodAdPlacer : MonoBehaviour
     {
         isActive = false;
         isOkToCreate = false;
+        if (createRoutine != null)
+        {
+            StopCoroutine(createRoutine);
+        }
     }
     void Update()
     {
@@ -26,7 +31,7 @@ public class GoodAdPlacer : MonoBehaviour
         }
         if (isOkToCreate)
         {
-            StartCoroutine(CountDownUntilCreation());
+            createRoutine = StartCoroutine(CountDownUntilCreation());
         }
         
     }
