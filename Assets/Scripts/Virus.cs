@@ -6,6 +6,7 @@ public class Virus : MonoBehaviour
     public float speed = 5f;
     public GameObject minionPrefab;
     public GameObject encryptOverlay;
+    public int minionCount = 3; // NUMBER OF MINIONS THAT SPAWN ON PHASE 2 START (was feeling cute)
     public float orbitRadius = 2f; // SIZE OF MINION ORBIT
     
     // PHASE 3 MOVEMENT CODE
@@ -21,6 +22,10 @@ public class Virus : MonoBehaviour
     // EXPLOSION CODE
     public float explosionTime = 1f; // LENGTH OF EXPLOSION
     float explosionTimer;
+
+    public GameObject[] normalAds;
+    public GameObject goodAd;
+    public GameObject badAd;
     
     // 0 = inactive, 1-3 = working, 4 = dead, 5 = exploding
     // 1 activates on start, 2 activates at 50%, 3 activates once minions are killed, 4 actives when hp = 0, 5 activates like 5 sec later idk
@@ -122,11 +127,11 @@ public class Virus : MonoBehaviour
     {
         phase = 2;
         PickPoint(); // BEGINS NEW MOVEMENT AI, PICKS POINT TO GO TO
-        minionsAlive = 3;
+        minionsAlive = minionCount;
 
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < minionCount; i++)
         {
-            float startAngle = i * 120f; // 0, 120, 240 = EQUAL SPACING
+            float startAngle = i * (360f / minionCount); // SPACES MINIONS EVENLY ALONG ORBIT
             GameObject minion = Instantiate(minionPrefab);
             minion.GetComponent<VirusMinion>().Setup(this, startAngle, orbitRadius);
         }
@@ -162,6 +167,22 @@ public class Virus : MonoBehaviour
         GetComponent<Animator>().Play("BOOM"); // explodes.
     }
     
+    void SpawnAd()
+    {
+        int roll = Random.Range(0, 10); // 0 TO 9
+        GameObject ad = normalAds[Random.Range(0, normalAds.Length)]; // 60% REGULAR
+        if (roll >= 8)
+        {
+            ad = badAd; // 20% BAD
+        }
+        else if (roll >= 6)
+        {
+            ad = goodAd; // 20% GOOD
+        }
+
+        Instantiate(ad, new Vector3(Random.Range(-4f, 4f), Random.Range(-2f, 2f), 10), Quaternion.identity);
+    }
+    
     void PickPoint()
     {
         float x = Random.Range(-7.5f, 7.5f); 
@@ -185,10 +206,25 @@ public class Virus : MonoBehaviour
         {
             speed += 0.05f;
             body.linearVelocity = body.linearVelocity.normalized * speed;
+            
+            if ((maxHp - hp) % 4 == 0) // EVERY 4TH HIT SPAWNS AN AD
+            {
+                SpawnAd();
+            }
+            
             if (hp <= maxHp / 2f) // AT 50% HP
             {
                 StartPhase2();
             }
         }
+        
+        if (phase == 3)
+        {
+            if ((maxHp - hp) % 8 == 0) // EVERY 8TH HIT SPAWNS AN AD
+            {
+                SpawnAd();
+            }
+        }
+
     }
 }

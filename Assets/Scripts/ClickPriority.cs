@@ -16,7 +16,7 @@ public class ClickPriority : MonoBehaviour
             // CHECKS IF MOUSE AND CLOSE BUTTON COLLIDE ON CLICK
             foreach (Collider2D hit in mouseClick)
             {
-                if (hit.CompareTag("AdClose"))
+                if (hit.CompareTag("AdClose") && !IsCovered(hit, mouseClick))
                 {
                     GoodAd goodAd = hit.GetComponentInParent<GoodAd>();
                     BadAd badAd = hit.GetComponentInParent<BadAd>();
@@ -59,7 +59,7 @@ public class ClickPriority : MonoBehaviour
                 }
             }
 
-            // 4rd priority: Main virus receives click and takes damage
+            // 4th priority: Main virus receives click and takes damage
             foreach (Collider2D hit in mouseClick)
             {
                 if (hit.CompareTag("Virus"))
@@ -70,5 +70,25 @@ public class ClickPriority : MonoBehaviour
                 }
             }
         }
+    }
+    
+    bool IsCovered(Collider2D close, Collider2D[] hits) // DETERMINES IF AN AD IS COVERED BY ANOTHER AD
+    {
+        int closeOrder = close.GetComponent<SpriteRenderer>().sortingOrder;
+
+        foreach (Collider2D other in hits)
+        {
+            if (other.CompareTag("Blocker"))
+            {
+                int otherOrder = other.GetComponent<SpriteRenderer>().sortingOrder;
+
+                if (otherOrder > closeOrder)
+                {
+                    return true;
+                }
+            }
+        }
+
+        return false;
     }
 }

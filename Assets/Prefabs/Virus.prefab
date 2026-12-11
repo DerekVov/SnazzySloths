@@ -297,18 +297,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1414c9ea4e44e40189f5c5d5b6039c08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Virus
-  maxHp: 1
+  maxHp: 80
   speed: 5
   minionPrefab: {fileID: 7077849693916211479, guid: b6c7116f7067f7041b52924f7667545f, type: 3}
   encryptOverlay: {fileID: 1393548094299588150}
+  minionCount: 4
   orbitRadius: 2
   maxSpeed: 12
   acceleration: 40
   slowDistance: 4
   spinSpeed: 360
   deathTime: 5
-  phase: 3
-  hp: 1
+  explosionTime: 1
+  normalAds:
+  - {fileID: 4249492728417758851, guid: ed8f829b1c3104da0b81c15875d8863e, type: 3}
+  - {fileID: 4249492728417758851, guid: 87cee55c621b24c89b7d2af8031bceab, type: 3}
+  - {fileID: 4249492728417758851, guid: a19d98a63567a4bea9551c56c86dafee, type: 3}
+  goodAd: {fileID: 4249492728417758851, guid: 72b44149c1b2f40738714e5af5e35cbe, type: 3}
+  badAd: {fileID: 4249492728417758851, guid: 3103bb1a56aba498dbe45eab0eaa0ab2, type: 3}
 --- !u!114 &949626828990423610
 MonoBehaviour:
   m_ObjectHideFlags: 0

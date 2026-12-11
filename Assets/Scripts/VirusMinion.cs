@@ -34,7 +34,8 @@ public class VirusMinion : MonoBehaviour
     void PlaceOnPath() // PLACES THE MINION IN ORBIT
     {
         float rad = angle * Mathf.Deg2Rad;
-        Vector3 offset = new Vector3(Mathf.Cos(rad), Mathf.Sin(rad), 0f) * radius; // DETERMINES ANGLE POSITION VIA SIN AND COS
+        float currentRadius = radius + Mathf.Sin(Time.time * 2f) * 0.8f; // MAKES ORBIT EXPAND AND CONTRACT VIA SIN CURVE
+        Vector3 offset = new Vector3(Mathf.Cos(rad), Mathf.Sin(rad), 0f) * currentRadius; // USES EVERYTHING TO DETERMINE CURRENT POSITION
         transform.position = parent.transform.position + offset; // PLACES MINION ON ANGLE OFFSET
     }
 
