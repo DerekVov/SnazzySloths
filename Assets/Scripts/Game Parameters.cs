@@ -13,5 +13,7 @@ public class GameParameters : MonoBehaviour
     public static float GoodAdMinSecondsToWait = 5f;
     public static float GoodAdMaxSecondsToWait = 9f;
     // Virus speed
+    public static float currentVirusSpeed = 5f;
     // Virus size?
+    public static float currentVirusSize = 3f;
 }
